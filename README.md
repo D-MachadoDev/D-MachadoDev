@@ -15,7 +15,7 @@
 
 ---
 
-**Ingeniero de Software Backend** en Medellín, Colombia. Diseño sistemas transaccionales, APIs con integridad de datos y arquitectura limpia/hexagonal en **.NET 10 / C#**, **TypeScript** y **PostgreSQL**.
+Diseño sistemas transaccionales, APIs con integridad de datos y arquitectura limpia/hexagonal.
 
 | Área | Enfoque |
 |---|---|
