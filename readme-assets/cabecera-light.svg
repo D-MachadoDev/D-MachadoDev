@@ -11,6 +11,7 @@
   </defs>
 
   <!-- Grid canvas without outer border -->
+  <rect width="880" height="230" fill="#ffffff"/>
   <rect width="880" height="230" fill="url(#grid-light)"/>
   <rect width="880" height="230" fill="url(#fade-light)"/>
 
